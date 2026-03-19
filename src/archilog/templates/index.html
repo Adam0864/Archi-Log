@@ -152,10 +152,10 @@
 </head>
 <body>
 <nav>
-    <a href="index">Accueil</a>
-    <a href="creercagnotte">Creer cagnotte</a>
-    <a href="creerdepense">Creer depense</a>
-    <a href="quidoitaqui">Qui doit à qui ?</a>
+<a href="{{ url_for('web_ui.index') }}">Accueil</a>
+<a href="{{ url_for('web_ui.creercagnottes') }}">Créer cagnotte</a>
+<a href="{{ url_for('web_ui.creerdepense') }}">Créer dépense</a>
+<a href="{{ url_for('web_ui.quidoitaqui') }}">Qui doit à qui ?</a>
 </nav>
 <div id="content">
 {% block content %}
@@ -167,7 +167,7 @@
             <th>Participant cagnotte {{ cagnotte[0] }}</th>
             <th>Montant</th>
             <th>Date</th>
-            <th><form method="post" action="{{ url_for('supprimercagnottes') }}">
+            <th><form method="post" action="{{ url_for('web_ui.supprimercagnottes') }}">
                     <input type="hidden" name="name" value="{{ cagnotte[0] }}">
                     <button type="submit">Supprimer</button>
                 </form></th>
@@ -181,7 +181,7 @@
             <td>{{ depense[2] }}€</td>
             <td>{{ depense[3] }}</td>
             <td>
-                <form method="post" action="{{ url_for('supprimerdepense') }}">
+                <form method="post" action="{{ url_for('web_ui.supprimerdepense') }}">
                     <input type="hidden" name="nameC" value="{{ depense[0] }}">
                     <input type="hidden" name="nameP" value="{{ depense[1] }}">
                     <button type="submit">Supprimer</button>

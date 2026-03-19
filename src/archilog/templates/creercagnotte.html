@@ -2,10 +2,12 @@
 {% block title %}Créer une cagnotte{% endblock %}
 
 {% block content %}
-<form method="POST">
+<form method="POST" action="/">
+{{ form.csrf_token }}
+{{ form.name.label }} {{ form.name(size=20) }}
     <label for="name">Nom :</label>
     <input type="text" name="name" id="name" required>
 
-    <button type="submit">Envoyer</button>
+    <input type="submit" value="Go">
 </form>
 {% endblock %}

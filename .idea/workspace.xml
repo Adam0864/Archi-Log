@@ -4,33 +4,44 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="39e616dc-abc9-4da1-b474-96aa4f18ce92" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/archilog-0.1.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PKG-INFO" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/archilog/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/archilog/data.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/archilog/domain.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/archilog/templates/PageMereForm.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/archilog/templates/creercagnotte.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/archilog/templates/creerdepense.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/archilog/templates/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/archilog/templates/quidoitaqui.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/archilog/views.py" afterDir="false" />
+    <list default="true" id="39e616dc-abc9-4da1-b474-96aa4f18ce92" name="Changes" comment="19/03/2026">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/appli_cagnotte.db" beforeDir="false" afterPath="$PROJECT_DIR$/appli_cagnotte.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/archilog/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/archilog/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/archilog/data.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/archilog/data.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/archilog/templates/PageMereForm.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/archilog/templates/PageMereForm.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/archilog/templates/creercagnotte.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/archilog/templates/creercagnotte.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/archilog/templates/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/archilog/templates/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/archilog/templates/quidoitaqui.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/archilog/templates/quidoitaqui.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/archilog/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/archilog/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Adam0864"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Adam0864/Archi-Log.git",
+    "accountId": "fa75857f-40f1-4b70-9e90-74146edb32ef"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
@@ -39,20 +50,21 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -69,11 +81,24 @@
       <option name="presentableId" value="Default" />
       <updated>1773326659733</updated>
       <workItem from="1773326660725" duration="4686000" />
-      <workItem from="1773930855541" duration="1019000" />
+      <workItem from="1773930855541" duration="7745000" />
     </task>
+    <task id="LOCAL-00001" summary="19/03/2026">
+      <option name="closed" value="true" />
+      <created>1773932045595</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1773932045595</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="19/03/2026" />
+    <option name="LAST_COMMIT_MESSAGE" value="19/03/2026" />
   </component>
 </project>

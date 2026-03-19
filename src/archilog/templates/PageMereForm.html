@@ -152,10 +152,10 @@
 </head>
 <body>
 <nav>
-    <a href="index">Accueil</a>
-    <a href="creercagnotte">Creer cagnotte</a>
-    <a href="creerdepense">Creer depense</a>
-    <a href="quidoitaqui">Qui doit à qui ?</a>
+<a href="{{ url_for('web_ui.index') }}">Accueil</a>
+<a href="{{ url_for('web_ui.creercagnottes') }}">Créer cagnotte</a>
+<a href="{{ url_for('web_ui.creerdepense') }}">Créer dépense</a>
+<a href="{{ url_for('web_ui.quidoitaqui') }}">Qui doit à qui ?</a>
 </nav>
 <div id="content">
     {% block content %}{% endblock %}

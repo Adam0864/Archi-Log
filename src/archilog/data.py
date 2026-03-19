@@ -1,10 +1,12 @@
 from dataclasses import dataclass
 import uuid
 from sqlalchemy import create_engine, MetaData, Table, Column, Integer, String, insert, select,Date,delete,update,func
+from dataclasses import dataclass
+
+from archilog import config
 
 
-DATABASE = "appli_cagnotte.db"
-engine = create_engine("sqlite:///"+DATABASE)
+engine = create_engine(config.DATABASE_URL, echo=config.DEBUG)
 metadata = MetaData()
 
 cagnottes = Table(
@@ -24,24 +26,6 @@ depenses = Table(
 )
 
 metadata.create_all(engine)
-
-"""
-with get_db() as db:
-    db.execute(
-            CREATE TABLE IF NOT EXISTS cagnottes(
-                nom TEXT PRIMARY KEY,
-                montant INTEGER DEFAULT 0
-            )
-        )
-    db.execute(
-            CREATE TABLE IF NOT EXISTS depenses(
-                nomC TEXT,
-                nomP TEXT,
-                montant INTEGER,
-                date TEXT
-            )
-        )
-"""
 
 @dataclass
 class Item:
