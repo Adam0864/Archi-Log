@@ -1,0 +1,23 @@
+{% extends "PageMereForm.html" %}
+{% block title %}Créer une cagnotte{% endblock %}
+
+{% block content %}
+<form method="POST">
+    <label for="nameC">Nom de la cagnotte :</label>
+    <select name="nameC">
+    {% for cagnotte in cagnottes %}
+        <option value="{{ cagnotte[0] }}" id="nameC">{{ cagnotte[0] }}</option>
+    {% endfor %}
+</select>
+{% if code_erreur==1 %}
+<p style="color: red"> Erreur dépense négative ou nulle </p>
+{%  endif %}
+    <label for="nameP">Nom du participant :</label>
+    <input type="text" name="nameP" id="nameP" required>
+
+    <label for="montant">Montant :</label>
+    <input type="number" name="montant" id="montant" required>
+
+    <button type="submit">Envoyer</button>
+</form>
+{% endblock %}

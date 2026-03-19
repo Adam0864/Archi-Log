@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Page - {% block title %}{% endblock %}</title>
+    <style>
+    /* ----------------------- */
+    /* Couleurs principales */
+    /* ----------------------- */
+    :root {
+        --bleu-principal: #009fe3;
+        --bleu-fonce: #007bb5;
+        --bleu-clair: #e6f6fc;
+        --gris-fond: #f4f9fc;
+        --blanc: #ffffff;
+    }
+
+    /* ----------------------- */
+    /* Base */
+    /* ----------------------- */
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: var(--gris-fond);
+        margin: 0;
+        padding: 0;
+        color: #2c3e50;
+    }
+
+    #content {
+        width: 90%;
+        max-width: 1000px;
+        margin: 40px auto;
+        background: var(--blanc);
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    h1, h2, h3 {
+        color: var(--bleu-principal);
+    }
+
+    /* ----------------------- */
+    /* Navigation */
+    /* ----------------------- */
+    nav {
+        background: var(--bleu-principal);
+        padding: 15px 0;
+        text-align: center;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 20px;
+        font-weight: 600;
+        transition: 0.2s;
+    }
+
+    nav a:hover {
+        color: var(--bleu-clair);
+    }
+
+    /* ----------------------- */
+    /* Tables */
+    /* ----------------------- */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 30px;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+
+    table th {
+        background: var(--bleu-principal);
+        color: white;
+        padding: 12px;
+        text-align: left;
+    }
+
+    table td {
+        padding: 10px 12px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    table tr:nth-child(even) {
+        background: var(--bleu-clair);
+    }
+
+    /* ----------------------- */
+    /* Formulaires */
+    /* ----------------------- */
+    form {
+        margin: 25px 0;
+    }
+
+    form label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: 600;
+        color: var(--bleu-fonce);
+    }
+
+    form input[type="text"],
+    form input[type="number"],
+    form select {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        transition: 0.2s;
+    }
+
+    form input:focus,
+    form select:focus {
+        border-color: var(--bleu-principal);
+        outline: none;
+        box-shadow: 0 0 5px rgba(0,159,227,0.4);
+    }
+
+    /* ----------------------- */
+    /* Boutons */
+    /* ----------------------- */
+    button {
+        background: var(--bleu-principal);
+        color: white;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: 0.2s;
+    }
+
+    button:hover {
+        background: var(--bleu-fonce);
+    }
+
+    /* Boutons supprimer */
+    table button {
+        background: #e74c3c;
+    }
+
+    table button:hover {
+        background: #c0392b;
+    }
+
+</style>
+</head>
+<body>
+<nav>
+    <a href="index">Accueil</a>
+    <a href="creercagnotte">Creer cagnotte</a>
+    <a href="creerdepense">Creer depense</a>
+    <a href="quidoitaqui">Qui doit à qui ?</a>
+</nav>
+<div id="content">
+    {% block content %}{% endblock %}
+</div>
+</body>
+</html>
